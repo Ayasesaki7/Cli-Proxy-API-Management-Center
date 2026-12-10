@@ -442,7 +442,8 @@
     "quota_refresh_single": "할당량 새로 고침",
     "quota_refresh_hint": "이 자격 증명의 할당량만 새로 고침합니다",
     "quota_refresh_success": "\"{{name}}\"의 할당량을 새로 고쳤습니다",
-    "quota_refresh_failed": "\"{{name}}\"의 할당량 새로 고침 실패: {{message}}"
+    "quota_refresh_failed": "\"{{name}}\"의 할당량 새로 고침 실패: {{message}}",
+    "filter_mistral": "Mistral Vibe"
   },
   "antigravity_subscription": {
     "plan_unknown": "알 수 없음",
@@ -673,6 +674,26 @@
     "weekly": "주간 한도",
     "unknown": "알 수 없음",
     "remaining": "{{percent}}% 남음"
+  },
+  "mistral_quota": {
+    "title": "Mistral Vibe Quota",
+    "empty_title": "No Mistral Vibe credentials",
+    "empty_desc": "Sign in with Mistral Vibe OAuth or upload a credential file to query quota.",
+    "idle": "Check quota",
+    "loading": "Querying Mistral Vibe quota…",
+    "load_failed": "Failed to query quota: {{message}}",
+    "missing_auth_index": "Auth file missing auth_index",
+    "empty_data": "No usable quota data returned.",
+    "invalid_response": "Mistral returned an invalid quota response.",
+    "request_failed": "Mistral quota request failed (HTTP {{status}}). Check that the credential is valid.",
+    "stale_request": "The connection or credential changed. Please retry.",
+    "plan": "Plan",
+    "payg": "Pay-as-you-go",
+    "payg_on": "Enabled",
+    "vibe": "Vibe Monthly Budget",
+    "api": "API Monthly Budget",
+    "unknown": "Unknown",
+    "remaining": "{{percent}}% remaining"
   },
   "kimi_quota": {
     "plan_label": "요금제",
@@ -1041,7 +1062,16 @@
     "login_proxy_invalid": "프록시 URL이 올바르지 않습니다. 호스트와 함께 http, https, socks5 또는 socks5h를 사용하세요(socks5는 포트 필요). 경로나 쿼리는 넣을 수 없습니다.",
     "login_proxy_in_use": "프록시를 통해 로그인 중",
     "sign_up_prompt": "계정이 없나요?",
-    "copied": "복사됨"
+    "copied": "복사됨",
+    "mistral_oauth_title": "Mistral Vibe OAuth",
+    "mistral_oauth_button": "Mistral Vibe 로그인 시작",
+    "mistral_open_link": "링크 열기",
+    "mistral_copy_link": "링크 복사",
+    "mistral_oauth_status_waiting": "인증 대기 중...",
+    "mistral_oauth_status_success": "인증에 성공했습니다!",
+    "mistral_oauth_status_error": "인증 실패:",
+    "mistral_oauth_start_error": "Mistral Vibe OAuth 시작 실패:",
+    "mistral_oauth_polling_error": "인증 상태 확인 실패:"
   },
   "stats": {
     "success": "성공",
@@ -2268,7 +2298,8 @@
       "apikeyFun": "APIKEY.FUN",
       "fennoAI": "FennoAI",
       "qiniuCloud": "Qiniu Cloud",
-      "kimi": "Kimi"
+      "kimi": "Kimi",
+      "mistral": "Mistral Vibe"
     },
     "table": {
       "metrics": {

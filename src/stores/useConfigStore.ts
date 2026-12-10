@@ -119,6 +119,9 @@ export const useConfigStore = create<ConfigState>((set, get) => ({
         case 'meta-api-key':
           nextConfig.metaApiKeys = value as Config['metaApiKeys'];
           break;
+        case 'mistral-api-key':
+          nextConfig.mistralApiKeys = value as Config['mistralApiKeys'];
+          break;
         case 'xai-api-key':
           nextConfig.xaiApiKeys = value as Config['xaiApiKeys'];
           break;

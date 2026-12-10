@@ -655,5 +655,47 @@ export function buildTimelineLane(input: TimelineLaneInput): TimelineLane {
     };
   }
 
+  if (provider === 'mistral') {
+    const sourceWindows =
+      (
+        quota as {
+          data?: {
+            windows?: {
+              id: 'vibe' | 'api';
+              usedPercent: number | null;
+              resetAtMs: number | null;
+            }[];
+          };
+        }
+      ).data?.windows ?? [];
+    const windows = sourceWindows
+      .filter((window) => typeof window.resetAtMs === 'number' && Number.isFinite(window.resetAtMs))
+      .map((window) => ({
+        ...window,
+        resetAtMs: window.resetAtMs as number,
+        periodHours: 24 * 30,
+      }));
+    const chosen = pickLaneWindow(windows, maxPeriodHours);
+    if (!chosen) return empty;
+
+    const remainingOf = (window: { usedPercent: number | null }) =>
+      typeof window.usedPercent === 'number' && Number.isFinite(window.usedPercent)
+        ? clampPercent(100 - window.usedPercent)
+        : null;
+
+    return {
+      ...empty,
+      anchorMs: chosen.resetAtMs,
+      periodHours: chosen.periodHours,
+      remaining: remainingOf(chosen),
+      limits: windows
+        .map((window) => ({
+          label: `mistral_quota.${window.id}`,
+          remaining: remainingOf(window),
+        }))
+        .filter((limit): limit is TimelineLimit => limit.remaining !== null),
+    };
+  }
+
   return empty;
 }

@@ -440,7 +440,8 @@
     "quota_refresh_single": "刷新额度",
     "quota_refresh_hint": "仅刷新该认证文件的额度",
     "quota_refresh_success": "已刷新 \"{{name}}\" 的额度",
-    "quota_refresh_failed": "刷新 \"{{name}}\" 的额度失败：{{message}}"
+    "quota_refresh_failed": "刷新 \"{{name}}\" 的额度失败：{{message}}",
+    "filter_mistral": "Mistral Vibe"
   },
   "antigravity_subscription": {
     "plan_unknown": "未知",
@@ -649,6 +650,26 @@
     "window_duration": "{{minutes}} 分钟限额",
     "window_duration_hours": "{{hours}} 小时限额",
     "weekly": "周限额",
+    "unknown": "未知",
+    "remaining": "剩余 {{percent}}%"
+  },
+  "mistral_quota": {
+    "title": "Mistral Vibe 额度",
+    "empty_title": "暂无 Mistral Vibe 凭证",
+    "empty_desc": "使用 Mistral Vibe OAuth 登录或上传认证文件后即可查询额度。",
+    "idle": "查询额度",
+    "loading": "正在查询 Mistral Vibe 额度…",
+    "load_failed": "额度查询失败：{{message}}",
+    "missing_auth_index": "认证文件缺少 auth_index",
+    "empty_data": "暂无可用的额度数据",
+    "invalid_response": "Mistral 返回的额度响应格式无效。",
+    "request_failed": "Mistral 额度请求失败（HTTP {{status}}），请检查凭证是否有效。",
+    "stale_request": "连接或凭证已变更，请重试。",
+    "plan": "套餐",
+    "payg": "按量付费",
+    "payg_on": "已开启",
+    "vibe": "Vibe 月度额度",
+    "api": "API 月度额度",
     "unknown": "未知",
     "remaining": "剩余 {{percent}}%"
   },
@@ -1034,7 +1055,16 @@
     "login_proxy_invalid": "代理 URL 无效。请使用 http、https、socks5 或 socks5h 并填写主机（socks5 需要端口），不能包含路径或查询参数。",
     "login_proxy_in_use": "本次登录通过代理",
     "sign_up_prompt": "还没有账号？",
-    "copied": "已复制"
+    "copied": "已复制",
+    "mistral_oauth_title": "Mistral Vibe OAuth",
+    "mistral_oauth_button": "开始 Mistral Vibe 登录",
+    "mistral_open_link": "打开链接",
+    "mistral_copy_link": "复制链接",
+    "mistral_oauth_status_waiting": "等待认证中…",
+    "mistral_oauth_status_success": "认证成功",
+    "mistral_oauth_status_error": "认证失败:",
+    "mistral_oauth_start_error": "启动 Mistral Vibe OAuth 失败:",
+    "mistral_oauth_polling_error": "检查认证状态失败:"
   },
   "stats": {
     "success": "成功",
@@ -2259,7 +2289,8 @@
       "apikeyFun": "APIKEY.FUN",
       "fennoAI": "FennoAI",
       "qiniuCloud": "七牛云",
-      "kimi": "Kimi"
+      "kimi": "Kimi",
+      "mistral": "Mistral Vibe"
     },
     "table": {
       "metrics": {

@@ -14,6 +14,7 @@ const nativeFamilies: ReadonlySet<ProviderBrand> = new Set([
   'interactions',
   'codex',
   'meta',
+  'mistral',
   'xai',
   'claude',
   'vertex',

@@ -380,7 +380,10 @@ function Lane({ lane, span, now, mode, cells, nowPercent, resolvedTheme }: LaneP
         <div className={styles.laneLimits}>
           {lane.limits.map((limit) => (
             <span key={limit.label} className={styles.laneLimit}>
-              {lane.provider === 'meta' ? t(limit.label) : limit.label} <b>{limit.remaining}%</b>
+              {lane.provider === 'meta' || lane.provider === 'mistral'
+                ? t(limit.label)
+                : limit.label}{' '}
+              <b>{limit.remaining}%</b>
             </span>
           ))}
         </div>

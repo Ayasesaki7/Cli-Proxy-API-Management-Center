@@ -389,6 +389,32 @@ export interface MetaQuotaState {
   errorStatus?: number;
 }
 
+export interface MistralQuotaWindow {
+  id: 'vibe' | 'api';
+  usedPercent: number | null;
+  initialBudget: number | null;
+  usedAmount: number | null;
+  currency: string;
+  /** Reset instant in Unix milliseconds. */
+  resetAtMs: number | null;
+  paygEnabled?: boolean;
+}
+
+export interface MistralQuotaData {
+  planName?: string;
+  paygEnabled?: boolean;
+  vibePaygEnabled?: boolean;
+  enterprise?: boolean;
+  windows: MistralQuotaWindow[];
+}
+
+export interface MistralQuotaState {
+  status: 'idle' | 'loading' | 'success' | 'error';
+  data?: MistralQuotaData;
+  error?: string;
+  errorStatus?: number;
+}
+
 // Kimi API payload types
 export interface KimiUsageDetail {
   used?: number | string;

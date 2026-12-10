@@ -3,6 +3,7 @@ import iconAntigravity from '@/assets/icons/antigravity.svg';
 import iconClaude from '@/assets/icons/claude.svg';
 import iconCodex from '@/assets/icons/codex.svg';
 import iconMeta from '@/assets/icons/meta.svg';
+import iconMistral from '@/assets/icons/mistral.svg';
 import iconCopilot from '@/assets/icons/copilot.svg';
 import iconDevin from '@/assets/icons/devin.svg';
 import iconDevinDark from '@/assets/icons/devin-dark.svg';
@@ -30,7 +31,7 @@ export type AuthFileModelItem = {
 export type AuthFileIconAsset = string | { light: string; dark: string };
 
 export type QuotaProviderType =
-  'antigravity' | 'claude' | 'copilot' | 'codex' | 'devin' | 'kimi' | 'meta' | 'google-ultra' | 'plugin' | 'xai';
+  'antigravity' | 'claude' | 'copilot' | 'codex' | 'devin' | 'kimi' | 'meta' | 'mistral' | 'google-ultra' | 'plugin' | 'xai';
 export type AuthFileQuotaFilter = string | null;
 export type OAuthConfigLoadError = 'loading' | 'unsupported' | 'load' | null;
 
@@ -38,6 +39,7 @@ export const QUOTA_PROVIDER_TYPES = new Set<QuotaProviderType>([
   'google-ultra',
   'copilot',
   'meta',
+  'mistral',
   'antigravity',
   'claude',
   'codex',
@@ -49,6 +51,7 @@ export const QUOTA_PROVIDER_TYPES = new Set<QuotaProviderType>([
 
 export const OAUTH_PROVIDER_PRESETS = [
   'meta',
+  'mistral',
   'copilot',
   'vertex',
   'aistudio',
@@ -74,6 +77,7 @@ export const AUTH_FILE_USING_API_PROVIDERS = new Set(['xai']);
 export const AUTH_FILE_MANUAL_REFRESH_PROVIDERS = new Set([
   'copilot',
   'meta',
+  'mistral',
   'antigravity',
   'google-ultra',
   'claude',
@@ -92,6 +96,7 @@ export const AUTH_FILE_ICONS: Record<string, AuthFileIconAsset> = {
   claude: iconClaude,
   codex: iconCodex,
   meta: iconMeta,
+  mistral: iconMistral,
   copilot: iconCopilot,
   devin: { light: iconDevin, dark: iconDevinDark },
   gemini: iconGemini,

@@ -12,6 +12,7 @@ export const MODEL_DISCOVERY_BRANDS: ReadonlyArray<ProviderBrand> = [
   'interactions',
   'codex',
   'meta',
+  'mistral',
   'xai',
   'claude',
   'openaiCompatibility',
@@ -118,9 +119,9 @@ export function useModelDiscovery(args: UseModelDiscoveryArgs): UseModelDiscover
             transport.authIndex,
             transport.proxyUrl
           );
-        } else if (brand === 'codex' || brand === 'meta' || brand === 'xai') {
+        } else if (brand === 'codex' || brand === 'meta' || brand === 'mistral' || brand === 'xai') {
           next = await modelsApi.fetchV1ModelsViaApiCall(
-            baseUrl,
+            baseUrl.trim() || (brand === 'mistral' ? 'https://api.mistral.ai/v1' : ''),
             key,
             baseHeaders,
             transport.authIndex,

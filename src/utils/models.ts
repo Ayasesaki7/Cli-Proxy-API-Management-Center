@@ -16,6 +16,11 @@ const MODEL_CATEGORIES = [
   { id: 'devin', label: 'Devin', patterns: [] },
   { id: 'meta', label: 'Muse', patterns: [/\bmuse(?:[-/\s]|$)/i] },
   {
+    id: 'mistral',
+    label: 'Mistral',
+    patterns: [/\bmistral/i, /\bdevstral/i, /\bcodestral/i, /\bmagistral/i, /\bministral/i, /\bpixtral/i],
+  },
+  {
     id: 'gpt',
     label: 'GPT',
     patterns: [/gpt/i, /\bo\d\b/i, /\bo\d+\.?/i, /\bchatgpt/i, /\bcodex(?:[-/_]|$)/i],

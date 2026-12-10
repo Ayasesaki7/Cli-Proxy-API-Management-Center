@@ -6,6 +6,7 @@ import {
 } from '@/features/providers/kimi';
 import type { PluginListEntry } from '@/types';
 import iconMeta from '@/assets/icons/meta.svg';
+import iconMistral from '@/assets/icons/mistral.svg';
 import iconCopilot from '@/assets/icons/copilot.svg';
 import iconCodex from '@/assets/icons/codex.svg';
 import iconClaude from '@/assets/icons/claude.svg';
@@ -154,6 +155,14 @@ export const OAUTH_PROVIDERS: BuiltInOAuthProviderCard[] = [
     flow: 'browser',
     signInNoteKey: 'auth_login.devin_oauth_hint',
   },
+  {
+    kind: 'builtin',
+    id: 'mistral',
+    label: 'Mistral Vibe',
+    titleKey: 'auth_login.mistral_oauth_title',
+    icon: iconMistral,
+    flow: 'browser',
+  },
 ];
 
 const BUILTIN_PROVIDER_IDS = new Set<string>(OAUTH_PROVIDERS.map((provider) => provider.id));
@@ -166,6 +175,7 @@ export const CALLBACK_SUPPORTED = new Set<string>([
   'google-ultra',
   'xai',
   'devin',
+  'mistral',
 ]);
 
 export const supportsManualCallback = (provider: OAuthProviderCard): boolean =>

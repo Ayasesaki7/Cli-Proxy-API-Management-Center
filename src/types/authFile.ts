@@ -13,6 +13,7 @@ export type AuthFileType =
   | 'codex'
   | 'devin'
   | 'meta'
+  | 'mistral'
   | 'copilot'
   | 'antigravity'
   | 'google-ultra'

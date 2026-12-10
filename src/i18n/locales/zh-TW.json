@@ -440,7 +440,8 @@
     "quota_refresh_single": "重新整理配額",
     "quota_refresh_hint": "僅重新整理該驗證檔案的配額",
     "quota_refresh_success": "已重新整理「{{name}}」的配額",
-    "quota_refresh_failed": "重新整理「{{name}}」的配額失敗：{{message}}"
+    "quota_refresh_failed": "重新整理「{{name}}」的配額失敗：{{message}}",
+    "filter_mistral": "Mistral Vibe"
   },
   "antigravity_subscription": {
     "plan_unknown": "未知",
@@ -649,6 +650,26 @@
     "window_duration": "{{minutes}} 分鐘限額",
     "window_duration_hours": "{{hours}} 小時限額",
     "weekly": "週限額",
+    "unknown": "未知",
+    "remaining": "剩餘 {{percent}}%"
+  },
+  "mistral_quota": {
+    "title": "Mistral Vibe 額度",
+    "empty_title": "暫無 Mistral Vibe 憑證",
+    "empty_desc": "使用 Mistral Vibe OAuth 登入或上傳認證檔案後即可查詢額度。",
+    "idle": "查詢額度",
+    "loading": "正在查詢 Mistral Vibe 額度…",
+    "load_failed": "額度查詢失敗：{{message}}",
+    "missing_auth_index": "認證檔案缺少 auth_index",
+    "empty_data": "暫無可用的額度資料",
+    "invalid_response": "Mistral 返回的額度回應格式無效。",
+    "request_failed": "Mistral 額度請求失敗（HTTP {{status}}），請檢查憑證是否有效。",
+    "stale_request": "連線或憑證已變更，請重試。",
+    "plan": "方案",
+    "payg": "按量付費",
+    "payg_on": "已開啟",
+    "vibe": "Vibe 月度額度",
+    "api": "API 月度額度",
     "unknown": "未知",
     "remaining": "剩餘 {{percent}}%"
   },
@@ -1034,7 +1055,16 @@
     "sign_up_prompt": "還沒有帳號？",
     "copied": "已複製",
     "login_another_account": "登入另一個帳號",
-    "view_auth_files": "查看驗證檔案"
+    "view_auth_files": "查看驗證檔案",
+    "mistral_oauth_title": "Mistral Vibe OAuth",
+    "mistral_oauth_button": "開始 Mistral Vibe 登入",
+    "mistral_open_link": "開啟連結",
+    "mistral_copy_link": "複製連結",
+    "mistral_oauth_status_waiting": "等待驗證中…",
+    "mistral_oauth_status_success": "驗證成功",
+    "mistral_oauth_status_error": "驗證失敗:",
+    "mistral_oauth_start_error": "啟動 Mistral Vibe OAuth 失敗:",
+    "mistral_oauth_polling_error": "檢查驗證狀態失敗:"
   },
   "stats": {
     "success": "成功",
@@ -2259,7 +2289,8 @@
       "apikeyFun": "APIKEY.FUN",
       "fennoAI": "FennoAI",
       "qiniuCloud": "七牛雲",
-      "kimi": "Kimi"
+      "kimi": "Kimi",
+      "mistral": "Mistral Vibe"
     },
     "table": {
       "metrics": {

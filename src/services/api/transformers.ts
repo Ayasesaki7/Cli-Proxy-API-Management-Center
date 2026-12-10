@@ -427,6 +427,10 @@ export const normalizeConfigResponse = (raw: unknown): Config => {
     'codex'
   ) as ProviderKeyConfig[];
   config.metaApiKeys = normalizeProviderGroups(at('api-keys.meta'), 'meta') as ProviderKeyConfig[];
+  config.mistralApiKeys = normalizeProviderGroups(
+    at('api-keys.mistral'),
+    'mistral'
+  ) as ProviderKeyConfig[];
   config.xaiApiKeys = normalizeProviderGroups(at('api-keys.xai'), 'xai') as ProviderKeyConfig[];
   config.claudeApiKeys = normalizeProviderGroups(
     at('api-keys.claude'),

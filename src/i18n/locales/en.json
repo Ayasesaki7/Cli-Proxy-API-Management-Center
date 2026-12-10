@@ -442,7 +442,8 @@
     "quota_refresh_single": "Refresh quota",
     "quota_refresh_hint": "Refresh quota only for this credential",
     "quota_refresh_success": "Quota refreshed for \"{{name}}\"",
-    "quota_refresh_failed": "Failed to refresh quota for \"{{name}}\": {{message}}"
+    "quota_refresh_failed": "Failed to refresh quota for \"{{name}}\": {{message}}",
+    "filter_mistral": "Mistral Vibe"
   },
   "antigravity_subscription": {
     "plan_unknown": "Unknown",
@@ -671,6 +672,26 @@
     "window_duration": "{{minutes}}-minute limit",
     "window_duration_hours": "{{hours}}-hour limit",
     "weekly": "Weekly limit",
+    "unknown": "Unknown",
+    "remaining": "{{percent}}% remaining"
+  },
+  "mistral_quota": {
+    "title": "Mistral Vibe Quota",
+    "empty_title": "No Mistral Vibe credentials",
+    "empty_desc": "Sign in with Mistral Vibe OAuth or upload a credential file to query quota.",
+    "idle": "Check quota",
+    "loading": "Querying Mistral Vibe quota…",
+    "load_failed": "Failed to query quota: {{message}}",
+    "missing_auth_index": "Auth file missing auth_index",
+    "empty_data": "No usable quota data returned.",
+    "invalid_response": "Mistral returned an invalid quota response.",
+    "request_failed": "Mistral quota request failed (HTTP {{status}}). Check that the credential is valid.",
+    "stale_request": "The connection or credential changed. Please retry.",
+    "plan": "Plan",
+    "payg": "Pay-as-you-go",
+    "payg_on": "Enabled",
+    "vibe": "Vibe Monthly Budget",
+    "api": "API Monthly Budget",
     "unknown": "Unknown",
     "remaining": "{{percent}}% remaining"
   },
@@ -1041,7 +1062,16 @@
     "login_proxy_invalid": "Invalid proxy URL. Use http, https, socks5 or socks5h with a host (socks5 needs a port), and no path or query.",
     "login_proxy_in_use": "Signing in through proxy",
     "sign_up_prompt": "No account yet?",
-    "copied": "Copied"
+    "copied": "Copied",
+    "mistral_oauth_title": "Mistral Vibe OAuth",
+    "mistral_oauth_button": "Start Mistral Vibe Login",
+    "mistral_open_link": "Open Link",
+    "mistral_copy_link": "Copy Link",
+    "mistral_oauth_status_waiting": "Waiting for authentication...",
+    "mistral_oauth_status_success": "Authentication successful!",
+    "mistral_oauth_status_error": "Authentication failed:",
+    "mistral_oauth_start_error": "Failed to start Mistral Vibe OAuth:",
+    "mistral_oauth_polling_error": "Failed to check authentication status:"
   },
   "stats": {
     "success": "Success",
@@ -2268,7 +2298,8 @@
       "apikeyFun": "APIKEY.FUN",
       "fennoAI": "FennoAI",
       "qiniuCloud": "Qiniu Cloud",
-      "kimi": "Kimi"
+      "kimi": "Kimi",
+      "mistral": "Mistral Vibe"
     },
     "table": {
       "metrics": {

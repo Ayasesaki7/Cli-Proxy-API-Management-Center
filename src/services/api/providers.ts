@@ -241,6 +241,7 @@ export type ProviderFamily =
   | 'interactions'
   | 'codex'
   | 'meta'
+  | 'mistral'
   | 'xai'
   | 'claude'
   | 'vertex'
@@ -830,6 +831,11 @@ export const providersApi = {
     updateKey('meta', apiKey, baseUrl, config),
   deleteMetaConfig: (apiKey: string, baseUrl?: string, source?: ProviderSource) =>
     deleteKey('meta', apiKey, baseUrl, source),
+  createMistralConfig: (config: ProviderKeyConfig) => createKey('mistral', config),
+  updateMistralConfig: (apiKey: string, baseUrl: string | undefined, config: ProviderKeyConfig) =>
+    updateKey('mistral', apiKey, baseUrl, config),
+  deleteMistralConfig: (apiKey: string, baseUrl?: string, source?: ProviderSource) =>
+    deleteKey('mistral', apiKey, baseUrl, source),
   createXAIConfig: (config: ProviderKeyConfig) => createKey('xai', config),
   updateXAIConfig: (apiKey: string, baseUrl: string | undefined, config: ProviderKeyConfig) =>
     updateKey('xai', apiKey, baseUrl, config),

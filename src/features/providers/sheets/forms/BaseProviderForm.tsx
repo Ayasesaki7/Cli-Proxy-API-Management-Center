@@ -104,6 +104,7 @@ const emptyApiKeyEntry = (): ApiKeyEntryInput => ({
   weight: undefined,
 });
 const META_API_BASE_URL = 'https://api.meta.ai/v1';
+const MISTRAL_API_BASE_URL = 'https://api.mistral.ai/v1';
 const XAI_API_BASE_URL = 'https://api.x.ai/v1';
 
 const stripDisableAllRule = (list?: string[]): string[] =>
@@ -125,7 +126,14 @@ function buildInitialForm(
     return {
       apiKey: '',
       name: '',
-      baseUrl: brand === 'meta' ? META_API_BASE_URL : brand === 'xai' ? XAI_API_BASE_URL : '',
+      baseUrl:
+        brand === 'meta'
+          ? META_API_BASE_URL
+          : brand === 'mistral'
+            ? MISTRAL_API_BASE_URL
+            : brand === 'xai'
+              ? XAI_API_BASE_URL
+              : '',
       proxyUrl: '',
       prefix: '',
       disabled: false,
@@ -152,6 +160,7 @@ function buildInitialForm(
         brand === 'openaiCompatibility' ||
         brand === 'codex' ||
         brand === 'meta' ||
+        brand === 'mistral' ||
         brand === 'xai' ||
         isClaudeLikeBrand(brand) ||
         brand === 'gemini' ||
@@ -264,6 +273,7 @@ function buildInitialForm(
     testModel:
       brand === 'codex' ||
       brand === 'meta' ||
+      brand === 'mistral' ||
       brand === 'xai' ||
       isClaudeLikeBrand(brand) ||
       brand === 'gemini' ||
@@ -533,11 +543,13 @@ function ProviderFields({
   const singleConnectivity =
     brand === 'codex' || brand === 'meta' || brand === 'xai'
       ? { status: connectivity.codexStatus, run: connectivity.runCodex }
-      : brand === 'gemini' || brand === 'interactions'
-        ? { status: connectivity.geminiStatus, run: connectivity.runGemini }
-        : isClaudeLikeBrand(brand)
-          ? { status: connectivity.claudeStatus, run: connectivity.runClaude }
-          : null;
+      : brand === 'mistral'
+        ? { status: connectivity.mistralStatus, run: connectivity.runMistral }
+        : brand === 'gemini' || brand === 'interactions'
+          ? { status: connectivity.geminiStatus, run: connectivity.runGemini }
+          : isClaudeLikeBrand(brand)
+            ? { status: connectivity.claudeStatus, run: connectivity.runClaude }
+            : null;
 
   const updateModelEntry = (idx: number, patch: Partial<ModelEntryInput>) => {
     updateField(

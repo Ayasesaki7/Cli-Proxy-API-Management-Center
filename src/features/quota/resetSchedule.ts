@@ -178,6 +178,35 @@ export function collectQuotaRowInstants(
       }));
   }
 
+  if (provider === 'mistral') {
+    const windows =
+      (
+        quota as {
+          data?: {
+            windows?: {
+              id: 'vibe' | 'api';
+              usedPercent: number | null;
+              resetAtMs: number | null;
+            }[];
+          };
+        }
+      ).data?.windows ?? [];
+
+    return windows
+      .filter(
+        (window) =>
+          typeof window.usedPercent === 'number' &&
+          Number.isFinite(window.usedPercent) &&
+          window.usedPercent > 0 &&
+          isUsableMs(window.resetAtMs)
+      )
+      .map((window) => ({
+        rowId: window.id,
+        atMs: window.resetAtMs as number,
+        kind: 'window' as const,
+      }));
+  }
+
   return [];
 }
 

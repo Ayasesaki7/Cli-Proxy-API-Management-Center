@@ -18,6 +18,7 @@ export type BuiltInOAuthProvider =
   | 'xai'
   | 'devin'
   | 'meta'
+  | 'mistral'
   | 'copilot';
 
 export interface OAuthStartResponse {
@@ -44,6 +45,7 @@ const WEBUI_SUPPORTED = new Set<string>([
   'google-ultra',
   'xai',
   'devin',
+  'mistral',
 ]);
 
 const normalizeProviderForManagementPath = (provider: string): string => {

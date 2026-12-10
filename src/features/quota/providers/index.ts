@@ -25,6 +25,8 @@ import { GOOGLE_ULTRA_CONFIG } from './googleUltra/data';
 import { GoogleUltraQuotaBody } from './googleUltra/GoogleUltraQuotaBody';
 import { META_CONFIG } from './meta/data';
 import { MetaQuotaBody } from './meta/MetaQuotaBody';
+import { MISTRAL_CONFIG } from './mistral/data';
+import { MistralQuotaBody } from './mistral/MistralQuotaBody';
 import { KIMI_CONFIG } from './kimi/data';
 import { KimiQuotaBody } from './kimi/KimiQuotaBody';
 import { PLUGIN_CONFIG } from './plugin/data';
@@ -68,6 +70,7 @@ export const QUOTA_ADAPTERS: Record<QuotaProviderType, QuotaAdapter> = {
   copilot: { ...COPILOT_CONFIG, Body: CopilotQuotaBody } as unknown as QuotaAdapter,
   'google-ultra': { ...GOOGLE_ULTRA_CONFIG, Body: GoogleUltraQuotaBody } as unknown as QuotaAdapter,
   meta: { ...META_CONFIG, Body: MetaQuotaBody } as unknown as QuotaAdapter,
+  mistral: { ...MISTRAL_CONFIG, Body: MistralQuotaBody } as unknown as QuotaAdapter,
   plugin: { ...PLUGIN_CONFIG, Body: PluginQuotaBody } as unknown as QuotaAdapter,
   xai: { ...XAI_CONFIG, Body: XaiQuotaBody } as unknown as QuotaAdapter,
 };

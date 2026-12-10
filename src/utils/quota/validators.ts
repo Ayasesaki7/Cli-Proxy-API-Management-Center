@@ -10,6 +10,7 @@ export function resolveAuthProvider(file: AuthFileItem): string {
   if (key === 'x-ai' || key === 'grok') return 'xai';
   // Kimi International (kimi.ai) accounts share Kimi's quota API on another host.
   if (key === 'kimi-ai') return 'kimi';
+  if (key === 'vibe' || key === 'mistral-vibe') return 'mistral';
   return key;
 }
 
@@ -46,6 +47,7 @@ export const BUILT_IN_QUOTA_PROVIDERS: ReadonlySet<string> = new Set([
   'kimi',
   'copilot',
   'meta',
+  'mistral',
   'google-ultra',
   'xai',
 ]);

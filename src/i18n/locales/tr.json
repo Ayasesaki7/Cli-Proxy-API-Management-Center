@@ -442,7 +442,8 @@
     "quota_refresh_single": "Kotayı Yenile",
     "quota_refresh_hint": "Yalnızca Bu Kimlik Bilgisinin Kotasını Yenile",
     "quota_refresh_success": "“{{name}}” için Kota Yenilendi",
-    "quota_refresh_failed": "“{{name}}” için Kota Yenilenemedi: {{message}}"
+    "quota_refresh_failed": "“{{name}}” için Kota Yenilenemedi: {{message}}",
+    "filter_mistral": "Mistral Vibe"
   },
   "antigravity_subscription": {
     "plan_unknown": "Bilinmiyor",
@@ -673,6 +674,26 @@
     "weekly": "Haftalık Sınır",
     "unknown": "Bilinmiyor",
     "remaining": "%{{percent}} Kaldı"
+  },
+  "mistral_quota": {
+    "title": "Mistral Vibe Quota",
+    "empty_title": "No Mistral Vibe credentials",
+    "empty_desc": "Sign in with Mistral Vibe OAuth or upload a credential file to query quota.",
+    "idle": "Check quota",
+    "loading": "Querying Mistral Vibe quota…",
+    "load_failed": "Failed to query quota: {{message}}",
+    "missing_auth_index": "Auth file missing auth_index",
+    "empty_data": "No usable quota data returned.",
+    "invalid_response": "Mistral returned an invalid quota response.",
+    "request_failed": "Mistral quota request failed (HTTP {{status}}). Check that the credential is valid.",
+    "stale_request": "The connection or credential changed. Please retry.",
+    "plan": "Plan",
+    "payg": "Pay-as-you-go",
+    "payg_on": "Enabled",
+    "vibe": "Vibe Monthly Budget",
+    "api": "API Monthly Budget",
+    "unknown": "Unknown",
+    "remaining": "{{percent}}% remaining"
   },
   "kimi_quota": {
     "plan_label": "Plan",
@@ -1041,7 +1062,16 @@
     "login_proxy_invalid": "Geçersiz proxy URL'si. Bir ana bilgisayarla birlikte http, https, socks5 veya socks5h kullanın (socks5 için port gerekir); yol veya sorgu eklemeyin.",
     "login_proxy_in_use": "Giriş proxy üzerinden yapılıyor",
     "sign_up_prompt": "Henüz Hesap Yok Mu?",
-    "copied": "Kopyalandı"
+    "copied": "Kopyalandı",
+    "mistral_oauth_title": "Mistral Vibe OAuth",
+    "mistral_oauth_button": "Mistral Vibe Girişini Başlat",
+    "mistral_open_link": "Bağlantıyı Aç",
+    "mistral_copy_link": "Bağlantıyı Kopyala",
+    "mistral_oauth_status_waiting": "Kimlik Doğrulama Bekleniyor...",
+    "mistral_oauth_status_success": "Kimlik Doğrulama Başarılı!",
+    "mistral_oauth_status_error": "Kimlik Doğrulama Başarısız:",
+    "mistral_oauth_start_error": "Mistral Vibe OAuth Başlatılamadı:",
+    "mistral_oauth_polling_error": "Kimlik Doğrulama Durumu Kontrol Edilemedi:"
   },
   "stats": {
     "success": "Başarılı",
@@ -2268,7 +2298,8 @@
       "apikeyFun": "APIKEY.FUN",
       "fennoAI": "FennoAI",
       "qiniuCloud": "Qiniu Cloud",
-      "kimi": "Kimi"
+      "kimi": "Kimi",
+      "mistral": "Mistral Vibe"
     },
     "table": {
       "metrics": {

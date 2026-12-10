@@ -15,6 +15,7 @@ const FAMILY_BRANDS: Record<string, ProviderBrand> = {
   interactions: 'interactions',
   codex: 'codex',
   meta: 'meta',
+  mistral: 'mistral',
   xai: 'xai',
   claude: 'claude',
   vertex: 'vertex',

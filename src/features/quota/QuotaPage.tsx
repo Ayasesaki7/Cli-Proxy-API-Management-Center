@@ -147,6 +147,7 @@ export function QuotaPage() {
   const copilotQuota = useQuotaStore((state) => state.copilotQuota);
   const googleUltraQuota = useQuotaStore((state) => state.googleUltraQuota);
   const metaQuota = useQuotaStore((state) => state.metaQuota);
+  const mistralQuota = useQuotaStore((state) => state.mistralQuota);
   const pluginQuota = useQuotaStore((state) => state.pluginQuota);
   const xaiQuota = useQuotaStore((state) => state.xaiQuota);
 
@@ -161,6 +162,7 @@ export function QuotaPage() {
         copilot: copilotQuota,
         'google-ultra': googleUltraQuota,
         meta: metaQuota,
+        mistral: mistralQuota,
         plugin: pluginQuota,
         xai: xaiQuota,
       }) as unknown as Record<QuotaProviderType, Record<string, QuotaCardState>>,
@@ -173,6 +175,7 @@ export function QuotaPage() {
       copilotQuota,
       googleUltraQuota,
       metaQuota,
+      mistralQuota,
       pluginQuota,
       xaiQuota,
     ]

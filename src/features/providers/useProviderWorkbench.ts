@@ -25,6 +25,7 @@ import {
   geminiToResource,
   interactionsToResource,
   metaToResource,
+  mistralToResource,
   openaiToResource,
   qiniuCloudToResource,
   aiCodeMirrorToResource,
@@ -154,7 +155,7 @@ const buildModelAliases = (
     .filter((m) => m.name);
 
 export const buildProviderKeyConfig = (
-  brand: 'gemini' | 'interactions' | 'codex' | 'meta' | 'xai' | 'claude' | 'vertex',
+  brand: 'gemini' | 'interactions' | 'codex' | 'meta' | 'mistral' | 'xai' | 'claude' | 'vertex',
   input: ProviderEntryFormInput,
   existing?: ProviderKeyConfig | null
 ): ProviderKeyConfig => {
@@ -514,6 +515,9 @@ export const buildProviderGroups = (config: Config): ProviderGroup[] => {
         break;
       case 'meta':
         resources = (config.metaApiKeys ?? []).map((item, index) => metaToResource(item, index));
+        break;
+      case 'mistral':
+        resources = (config.mistralApiKeys ?? []).map((item, index) => mistralToResource(item, index));
         break;
       case 'xai':
         resources = (config.xaiApiKeys ?? []).map((item, index) => xaiToResource(item, index));

@@ -2,6 +2,8 @@ const OAUTH_PROVIDER_ALIASES: Record<string, string> = {
   'anti-gravity': 'antigravity',
   grok: 'xai',
   muse: 'meta',
+  vibe: 'mistral',
+  'mistral-vibe': 'mistral',
   'x-ai': 'xai',
   'x.ai': 'xai',
 };
@@ -15,7 +17,9 @@ export const normalizeOAuthProviderKey = (value: string): string => {
 
 export const normalizeManagementOAuthProviderKey = (value: string): string => {
   const key = value.trim().toLowerCase();
-  return key === 'muse' ? 'meta' : key;
+  if (key === 'muse') return 'meta';
+  if (key === 'vibe' || key === 'mistral-vibe') return 'mistral';
+  return key;
 };
 
 export const isManagementOAuthProviderKey = (value: string): boolean =>
